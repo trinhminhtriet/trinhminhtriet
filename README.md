@@ -39,6 +39,9 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [bittensorrider](https://github.com/bittensorrider)
+- [DoveScrib](https://github.com/DoveScrib)
+- [AI-pro017](https://github.com/AI-pro017)
 - [thomas19930118](https://github.com/thomas19930118)
 - [vitor1914](https://github.com/vitor1914)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
@@ -46,9 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [DAFF0DILS](https://github.com/DAFF0DILS)
 - [caiba-red](https://github.com/caiba-red)
 - [programmerbnd](https://github.com/programmerbnd)
-- [infoversedev](https://github.com/infoversedev)
-- [PaulKabyn](https://github.com/PaulKabyn)
-- [abolfazlgoodam-art](https://github.com/abolfazlgoodam-art)
 
 ## ⭐ Recent stars
 
