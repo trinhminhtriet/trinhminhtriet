@@ -33,22 +33,22 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 ## 👷 Check out what I'm currently working on
 
 - [trinhminhtriet/awesome-job-boards](https://github.com/trinhminhtriet/awesome-job-boards) - 🚀 A curated list of awesome job boards for developers, designers, and tech enthusiasts. Find remote work, freelance gigs, or full-time positions. Contributions welcome!  (3 weeks ago)
-- [trinhminhtriet/pingy](https://github.com/trinhminhtriet/pingy) - ⚡ Pingy: A fast, concurrent Rust-based ping tool with real-time updates & visual charts! 📊🚀 (3 weeks ago)
-- [trinhminhtriet/git-author](https://github.com/trinhminhtriet/git-author) - 🔍 git-author – Identify codebase authorship at a component level, beyond git blame, for better ownership insights. (3 weeks ago)
-- [trinhminhtriet/gloc](https://github.com/trinhminhtriet/gloc) - 🚀 gloc – A blazing-fast LOC (Lines of Code) counter in Go, inspired by tokei. Simple & efficient! (3 weeks ago)
+- [trinhminhtriet/pingy](https://github.com/trinhminhtriet/pingy) - ⚡ Pingy: A fast, concurrent Rust-based ping tool with real-time updates & visual charts! 📊🚀 (4 weeks ago)
+- [trinhminhtriet/git-author](https://github.com/trinhminhtriet/git-author) - 🔍 git-author – Identify codebase authorship at a component level, beyond git blame, for better ownership insights. (4 weeks ago)
+- [trinhminhtriet/gloc](https://github.com/trinhminhtriet/gloc) - 🚀 gloc – A blazing-fast LOC (Lines of Code) counter in Go, inspired by tokei. Simple & efficient! (4 weeks ago)
 
 ## 👯 Check out my recent followers
 
+- [brunopardim](https://github.com/brunopardim)
+- [mohamedelmougy](https://github.com/mohamedelmougy)
+- [codoidieu](https://github.com/codoidieu)
 - [bittensorrider](https://github.com/bittensorrider)
 - [DoveScrib](https://github.com/DoveScrib)
 - [AI-pro017](https://github.com/AI-pro017)
-- [thomas19930118](https://github.com/thomas19930118)
+- [solardev0821](https://github.com/solardev0821)
 - [vitor1914](https://github.com/vitor1914)
-- [mohamedelmougy](https://github.com/mohamedelmougy)
 - [samiulcse1](https://github.com/samiulcse1)
 - [DAFF0DILS](https://github.com/DAFF0DILS)
-- [caiba-red](https://github.com/caiba-red)
-- [programmerbnd](https://github.com/programmerbnd)
 
 ## ⭐ Recent stars
 
