@@ -32,23 +32,23 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👷 Check out what I'm currently working on
 
-- [trinhminhtriet/awesome-job-boards](https://github.com/trinhminhtriet/awesome-job-boards) - 🚀 A curated list of awesome job boards for developers, designers, and tech enthusiasts. Find remote work, freelance gigs, or full-time positions. Contributions welcome!  (4 weeks ago)
+- [trinhminhtriet/awesome-job-boards](https://github.com/trinhminhtriet/awesome-job-boards) - 🚀 A curated list of awesome job boards for developers, designers, and tech enthusiasts. Find remote work, freelance gigs, or full-time positions. Contributions welcome!  (1 month ago)
 - [trinhminhtriet/pingy](https://github.com/trinhminhtriet/pingy) - ⚡ Pingy: A fast, concurrent Rust-based ping tool with real-time updates & visual charts! 📊🚀 (1 month ago)
 - [trinhminhtriet/git-author](https://github.com/trinhminhtriet/git-author) - 🔍 git-author – Identify codebase authorship at a component level, beyond git blame, for better ownership insights. (1 month ago)
 - [trinhminhtriet/gloc](https://github.com/trinhminhtriet/gloc) - 🚀 gloc – A blazing-fast LOC (Lines of Code) counter in Go, inspired by tokei. Simple & efficient! (1 month ago)
 
 ## 👯 Check out my recent followers
 
+- [EdetDavid](https://github.com/EdetDavid)
+- [aliblik](https://github.com/aliblik)
+- [Htun774](https://github.com/Htun774)
+- [sunarus](https://github.com/sunarus)
+- [mohamedelmougy](https://github.com/mohamedelmougy)
 - [tung1883](https://github.com/tung1883)
 - [xjustice-x1](https://github.com/xjustice-x1)
 - [samuelogada20-web](https://github.com/samuelogada20-web)
-- [mohamedelmougy](https://github.com/mohamedelmougy)
 - [kostis500](https://github.com/kostis500)
 - [sugatoray](https://github.com/sugatoray)
-- [BenjaminLee-tech](https://github.com/BenjaminLee-tech)
-- [brunopardim](https://github.com/brunopardim)
-- [codoidieu](https://github.com/codoidieu)
-- [bittensorrider](https://github.com/bittensorrider)
 
 ## ⭐ Recent stars
 
