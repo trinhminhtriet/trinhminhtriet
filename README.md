@@ -39,16 +39,16 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [ArtJack](https://github.com/ArtJack)
+- [mohamedelmougy](https://github.com/mohamedelmougy)
 - [EdetDavid](https://github.com/EdetDavid)
 - [aliblik](https://github.com/aliblik)
 - [Htun774](https://github.com/Htun774)
 - [sunarus](https://github.com/sunarus)
-- [mohamedelmougy](https://github.com/mohamedelmougy)
 - [tung1883](https://github.com/tung1883)
 - [xjustice-x1](https://github.com/xjustice-x1)
 - [samuelogada20-web](https://github.com/samuelogada20-web)
 - [kostis500](https://github.com/kostis500)
-- [sugatoray](https://github.com/sugatoray)
 
 ## ⭐ Recent stars
 
