@@ -39,6 +39,8 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [ThaboMokoena261183](https://github.com/ThaboMokoena261183)
+- [SeismicNG](https://github.com/SeismicNG)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
 - [Kwynto](https://github.com/Kwynto)
 - [marlon-agents](https://github.com/marlon-agents)
@@ -47,8 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [aliblik](https://github.com/aliblik)
 - [Htun774](https://github.com/Htun774)
 - [sunarus](https://github.com/sunarus)
-- [tung1883](https://github.com/tung1883)
-- [xjustice-x1](https://github.com/xjustice-x1)
 
 ## ⭐ Recent stars
 
