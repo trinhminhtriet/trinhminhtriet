@@ -39,6 +39,8 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [dozykitten](https://github.com/dozykitten)
+- [Icaro0310](https://github.com/Icaro0310)
 - [ThaboMokoena261183](https://github.com/ThaboMokoena261183)
 - [SeismicNG](https://github.com/SeismicNG)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
@@ -47,8 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [ArtJack](https://github.com/ArtJack)
 - [EdetDavid](https://github.com/EdetDavid)
 - [aliblik](https://github.com/aliblik)
-- [Htun774](https://github.com/Htun774)
-- [sunarus](https://github.com/sunarus)
 
 ## ⭐ Recent stars
 
