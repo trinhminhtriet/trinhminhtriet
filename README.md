@@ -39,8 +39,8 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [bahattinyunus](https://github.com/bahattinyunus)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
-- [nancodero](https://github.com/nancodero)
 - [dozykitten](https://github.com/dozykitten)
 - [Icaro0310](https://github.com/Icaro0310)
 - [ThaboMokoena261183](https://github.com/ThaboMokoena261183)
