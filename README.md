@@ -39,6 +39,8 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [darshi1337](https://github.com/darshi1337)
+- [lightunicon](https://github.com/lightunicon)
 - [bahattinyunus](https://github.com/bahattinyunus)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
 - [dozykitten](https://github.com/dozykitten)
@@ -47,8 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [SeismicNG](https://github.com/SeismicNG)
 - [Kwynto](https://github.com/Kwynto)
 - [marlon-agents](https://github.com/marlon-agents)
-- [ArtJack](https://github.com/ArtJack)
-- [EdetDavid](https://github.com/EdetDavid)
 
 ## ⭐ Recent stars
 
