@@ -39,16 +39,16 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [temptypo](https://github.com/temptypo)
+- [sharpsalt](https://github.com/sharpsalt)
+- [yasinsaee](https://github.com/yasinsaee)
+- [dev11062004](https://github.com/dev11062004)
+- [Sumersingpatil2694](https://github.com/Sumersingpatil2694)
 - [danielsobral](https://github.com/danielsobral)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
 - [darshi1337](https://github.com/darshi1337)
 - [lightunicon](https://github.com/lightunicon)
 - [bahattinyunus](https://github.com/bahattinyunus)
-- [dozykitten](https://github.com/dozykitten)
-- [Icaro0310](https://github.com/Icaro0310)
-- [ThaboMokoena261183](https://github.com/ThaboMokoena261183)
-- [SeismicNG](https://github.com/SeismicNG)
-- [Kwynto](https://github.com/Kwynto)
 
 ## ⭐ Recent stars
 
