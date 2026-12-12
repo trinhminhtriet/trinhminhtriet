@@ -39,6 +39,9 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [exxf](https://github.com/exxf)
+- [sendpm](https://github.com/sendpm)
+- [LukasNolting](https://github.com/LukasNolting)
 - [temptypo](https://github.com/temptypo)
 - [sharpsalt](https://github.com/sharpsalt)
 - [yasinsaee](https://github.com/yasinsaee)
@@ -46,9 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [Sumersingpatil2694](https://github.com/Sumersingpatil2694)
 - [danielsobral](https://github.com/danielsobral)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
-- [darshi1337](https://github.com/darshi1337)
-- [lightunicon](https://github.com/lightunicon)
-- [bahattinyunus](https://github.com/bahattinyunus)
 
 ## ⭐ Recent stars
 
