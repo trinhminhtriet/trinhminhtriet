@@ -39,20 +39,20 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
-- [exxf](https://github.com/exxf)
-- [sendpm](https://github.com/sendpm)
-- [LukasNolting](https://github.com/LukasNolting)
-- [temptypo](https://github.com/temptypo)
-- [sharpsalt](https://github.com/sharpsalt)
-- [yasinsaee](https://github.com/yasinsaee)
-- [dev11062004](https://github.com/dev11062004)
-- [Sumersingpatil2694](https://github.com/Sumersingpatil2694)
-- [danielsobral](https://github.com/danielsobral)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
+- [huanchain](https://github.com/huanchain)
+- [jamdeoa](https://github.com/jamdeoa)
+- [keen9955](https://github.com/keen9955)
+- [Sherifhossameldin](https://github.com/Sherifhossameldin)
+- [RainerFuhrmann](https://github.com/RainerFuhrmann)
+- [Iannnmx](https://github.com/Iannnmx)
+- [chadimohammed](https://github.com/chadimohammed)
+- [killauxy](https://github.com/killauxy)
+- [SarahSMR](https://github.com/SarahSMR)
 
 ## ⭐ Recent stars
 
-- [luubinhan/dev-proxy](https://github.com/luubinhan/dev-proxy) (11 months ago)
+- [luubinhan/dev-proxy](https://github.com/luubinhan/dev-proxy) (1 year ago)
 - [Aiano/FOC](https://github.com/Aiano/FOC) - A BLDC motor driver using FOC algorithm. (1 year ago)
 - [RollingGecko/VescUartControl](https://github.com/RollingGecko/VescUartControl) - Arduino library to interface with the VESC bldc over UART. (1 year ago)
 - [pekkaroi/bldc-drive](https://github.com/pekkaroi/bldc-drive) - Cheap and simple brushless DC motor driver designed for CNC applications using STM32 microcontroller (1 year ago)
