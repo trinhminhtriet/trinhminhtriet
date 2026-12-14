@@ -39,16 +39,16 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [soka1998](https://github.com/soka1998)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
 - [huanchain](https://github.com/huanchain)
 - [jamdeoa](https://github.com/jamdeoa)
 - [keen9955](https://github.com/keen9955)
-- [Sherifhossameldin](https://github.com/Sherifhossameldin)
-- [RainerFuhrmann](https://github.com/RainerFuhrmann)
 - [Iannnmx](https://github.com/Iannnmx)
 - [chadimohammed](https://github.com/chadimohammed)
 - [killauxy](https://github.com/killauxy)
 - [SarahSMR](https://github.com/SarahSMR)
+- [Maceta1994](https://github.com/Maceta1994)
 
 ## ⭐ Recent stars
 
