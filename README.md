@@ -39,6 +39,7 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [dbrrt](https://github.com/dbrrt)
 - [NHTanvir](https://github.com/NHTanvir)
 - [sarfaraz-ahmad-sa](https://github.com/sarfaraz-ahmad-sa)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
@@ -48,7 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [arzummammadova](https://github.com/arzummammadova)
 - [soka1998](https://github.com/soka1998)
 - [huanchain](https://github.com/huanchain)
-- [jamdeoa](https://github.com/jamdeoa)
 
 ## ⭐ Recent stars
 
