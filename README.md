@@ -39,11 +39,11 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [NHTanvir](https://github.com/NHTanvir)
 - [sarfaraz-ahmad-sa](https://github.com/sarfaraz-ahmad-sa)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
 - [Ezequielsantosdc](https://github.com/Ezequielsantosdc)
 - [bmxv](https://github.com/bmxv)
-- [NHTanvir](https://github.com/NHTanvir)
 - [murilo-moncao](https://github.com/murilo-moncao)
 - [arzummammadova](https://github.com/arzummammadova)
 - [soka1998](https://github.com/soka1998)
