@@ -39,16 +39,16 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [honeydatax](https://github.com/honeydatax)
+- [EruZerion](https://github.com/EruZerion)
+- [olruggioqifrey](https://github.com/olruggioqifrey)
+- [dettox](https://github.com/dettox)
 - [ravensbjorn](https://github.com/ravensbjorn)
 - [Sumersingpatil2694](https://github.com/Sumersingpatil2694)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
 - [AlakhiarovSalekh](https://github.com/AlakhiarovSalekh)
 - [apolosan](https://github.com/apolosan)
 - [2800mhz](https://github.com/2800mhz)
-- [dbrrt](https://github.com/dbrrt)
-- [NHTanvir](https://github.com/NHTanvir)
-- [sarfaraz-ahmad-sa](https://github.com/sarfaraz-ahmad-sa)
-- [bmxv](https://github.com/bmxv)
 
 ## ⭐ Recent stars
 
