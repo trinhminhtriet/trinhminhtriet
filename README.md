@@ -39,16 +39,16 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [arn-c0de](https://github.com/arn-c0de)
+- [mohamedelmougy](https://github.com/mohamedelmougy)
+- [markocira](https://github.com/markocira)
+- [infinitelife102](https://github.com/infinitelife102)
+- [NHTanvir](https://github.com/NHTanvir)
+- [peterfulle](https://github.com/peterfulle)
 - [Ivantech21](https://github.com/Ivantech21)
 - [ritanurwahyuni](https://github.com/ritanurwahyuni)
 - [TOMY433-MAKKE](https://github.com/TOMY433-MAKKE)
 - [Marindra2001](https://github.com/Marindra2001)
-- [mohamedelmougy](https://github.com/mohamedelmougy)
-- [zahoor000](https://github.com/zahoor000)
-- [honeydatax](https://github.com/honeydatax)
-- [EruZerion](https://github.com/EruZerion)
-- [olruggioqifrey](https://github.com/olruggioqifrey)
-- [dettox](https://github.com/dettox)
 
 ## ⭐ Recent stars
 
