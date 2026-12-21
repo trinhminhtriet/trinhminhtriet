@@ -39,6 +39,7 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [SadeeshaJayaweera](https://github.com/SadeeshaJayaweera)
 - [AliSabet81](https://github.com/AliSabet81)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
 - [tobias-volckmann162](https://github.com/tobias-volckmann162)
@@ -48,7 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [joestarChan](https://github.com/joestarChan)
 - [agenciabesouro](https://github.com/agenciabesouro)
 - [pivotecia](https://github.com/pivotecia)
-- [arn-c0de](https://github.com/arn-c0de)
 
 ## ⭐ Recent stars
 
