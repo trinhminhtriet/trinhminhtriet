@@ -39,8 +39,9 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
-- [diluxlane](https://github.com/diluxlane)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
+- [alexbritodev](https://github.com/alexbritodev)
+- [diluxlane](https://github.com/diluxlane)
 - [Ballwictb](https://github.com/Ballwictb)
 - [SadeeshaJayaweera](https://github.com/SadeeshaJayaweera)
 - [AliSabet81](https://github.com/AliSabet81)
@@ -48,7 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [contatosolario](https://github.com/contatosolario)
 - [fernandorototech](https://github.com/fernandorototech)
 - [matrizsistemas18](https://github.com/matrizsistemas18)
-- [joestarChan](https://github.com/joestarChan)
 
 ## ⭐ Recent stars
 
