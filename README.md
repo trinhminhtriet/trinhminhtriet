@@ -39,6 +39,7 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [Icaro0310](https://github.com/Icaro0310)
 - [itzskeetw](https://github.com/itzskeetw)
 - [mohamedelmougy](https://github.com/mohamedelmougy)
 - [viames](https://github.com/viames)
@@ -48,7 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [SadeeshaJayaweera](https://github.com/SadeeshaJayaweera)
 - [AliSabet81](https://github.com/AliSabet81)
 - [fernandorototech](https://github.com/fernandorototech)
-- [matrizsistemas18](https://github.com/matrizsistemas18)
 
 ## ⭐ Recent stars
 
