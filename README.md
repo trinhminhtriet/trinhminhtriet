@@ -39,9 +39,9 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 
 ## 👯 Check out my recent followers
 
+- [mohamedelmougy](https://github.com/mohamedelmougy)
 - [Bashar-Omar](https://github.com/Bashar-Omar)
 - [dennohpeter](https://github.com/dennohpeter)
-- [mohamedelmougy](https://github.com/mohamedelmougy)
 - [Robby56962354](https://github.com/Robby56962354)
 - [Icaro0310](https://github.com/Icaro0310)
 - [itzskeetw](https://github.com/itzskeetw)
