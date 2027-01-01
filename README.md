@@ -43,12 +43,12 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [Bashar-Omar](https://github.com/Bashar-Omar)
 - [dennohpeter](https://github.com/dennohpeter)
 - [Robby56962354](https://github.com/Robby56962354)
-- [Icaro0310](https://github.com/Icaro0310)
 - [itzskeetw](https://github.com/itzskeetw)
 - [SoIidarity](https://github.com/SoIidarity)
 - [alexbritodev](https://github.com/alexbritodev)
 - [diluxlane](https://github.com/diluxlane)
 - [AliSabet81](https://github.com/AliSabet81)
+- [arn-c0de](https://github.com/arn-c0de)
 
 ## ⭐ Recent stars
 
