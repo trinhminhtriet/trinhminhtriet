@@ -40,6 +40,7 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 ## 👯 Check out my recent followers
 
 - [mohamedelmougy](https://github.com/mohamedelmougy)
+- [genZadelio](https://github.com/genZadelio)
 - [Bashar-Omar](https://github.com/Bashar-Omar)
 - [dennohpeter](https://github.com/dennohpeter)
 - [Robby56962354](https://github.com/Robby56962354)
@@ -48,7 +49,6 @@ Feel free to reach out to me on [LinkedIn](https://linkedin.com/in/triet-trinh) 
 - [alexbritodev](https://github.com/alexbritodev)
 - [diluxlane](https://github.com/diluxlane)
 - [AliSabet81](https://github.com/AliSabet81)
-- [arn-c0de](https://github.com/arn-c0de)
 
 ## ⭐ Recent stars
 
